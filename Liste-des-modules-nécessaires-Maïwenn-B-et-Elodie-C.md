@@ -9,7 +9,7 @@
 **# Lien du repo github :**
 [https://github.com/MaiwennB/python](https://github.com/MaiwennB/python)
 
-* # Export sql de la bdd
+** # Export sql de la bdd **
 [https://github.com/MaiwennB/python/blob/master/infosPC.sql](https://github.com/MaiwennB/python/blob/master/infosPC.sql)
 
 /!\ Il faut crée une base "python" avant de lancer l'appli
